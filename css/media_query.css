@@ -1,0 +1,103 @@
+@media (max-width:1280px)
+{
+    .innergame
+    {
+        width: 350px;
+    } 
+}
+@media (max-width:992px)
+{
+    .row
+    {
+        margin-top: 50px;      
+    }
+    .inner-left
+    {
+        width: 75%;
+        padding-block: 10px;
+        text-align: center;
+    }
+    .container-form
+    {
+    display: grid; 
+    grid-template-columns: 1fr; 
+    grid-template-rows: 1fr; 
+    gap: 15px 15px; 
+    grid-template-areas: 
+        "item1 "
+        "item2 "
+        "item3 "
+        "item4"
+        "form"
+        ; 
+    }
+}
+@media (max-width : 576px)
+{
+    .image
+    {
+    width: 100%;
+    height: 220px;
+    }
+    .inner-left
+    {
+        width: 100%;
+    }
+    .inner-left p{
+        font-size: 14px
+    }
+    .start ,.watch
+    {
+        width: 100%;
+    }
+    .over
+    {
+        width: 130px;
+        height: 75px;
+        bottom: -15px;
+        left: -10px;
+    }
+    .innergame
+    {
+        width: 300px;
+        height: 200px;
+    }
+    .innerdo , .innerimg
+    {
+        height: 180px;
+    }
+    .innerdo span
+    {
+        font-size: 16px !important;
+    }
+    .innerdo i
+    {
+        width: 50px;
+        height: 50px;
+    }
+    .more , .games h1
+    {
+        font-size: 22px;
+    }
+    .innerdo::before , .innerdo::after
+    {
+        width: 20px;
+        height: 20px;
+    }
+    .spangames::before,.spangames::after
+    {
+        width: 60px;
+    }
+    .spangames::before 
+    {
+        left:-75px ;
+    }
+    .spangames::after
+    {
+        right:-70px ;
+    }
+    .overfooter
+    {
+        text-align: center;
+    }
+}
